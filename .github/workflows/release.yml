@@ -39,7 +39,7 @@ jobs:
       # https://github.com/changesets/action
       - name: Create release PR or publish to npm
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           pr-title: 'Publish release'
           commit-message: 'chore: publish release'
